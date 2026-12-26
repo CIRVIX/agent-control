@@ -1,9 +1,9 @@
 {
   "name": "@cirvix_ai/agent-control",
-  "version": "0.3.1",
-  "description": "Cirvix AgentControl \u2014 runtime governance for AI agents. Scan what is ungoverned, evaluate policy, and broker tool calls.",
+  "version": "0.3.2",
+  "description": "Discontinued. Cirvix AgentControl gets no more updates. Cirvix is now an AI code reviewer for pull requests: https://cirvix.com",
   "license": "Apache-2.0",
-  "homepage": "https://cirvix.com/",
+  "homepage": "https://join.cirvix.com/agentcontrol",
   "type": "module",
   "bin": {
     "cirvix": "./bin/cirvix.mjs"

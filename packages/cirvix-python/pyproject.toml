@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "cirvix"
-version = "0.3.1"
-description = "Runtime governance for AI agents — evaluate every tool call against policy before it executes."
+version = "0.3.2"
+description = "Discontinued. Cirvix AgentControl gets no more updates. Cirvix is now an AI code reviewer for pull requests: https://cirvix.com"
 readme = "README.md"
 requires-python = ">=3.9"
 license = "Apache-2.0"
@@ -19,7 +19,7 @@ keywords = ["ai", "agents", "security", "policy", "governance", "llm", "mcp"]
 dependencies = []
 
 classifiers = [
-  "Development Status :: 3 - Alpha",
+  "Development Status :: 7 - Inactive",
   "Intended Audience :: Developers",
   "Topic :: Security",
   "Programming Language :: Python :: 3",
@@ -27,8 +27,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://cirvix.com/"
-Documentation = "https://cirvix.com/sdks.html"
+Homepage = "https://join.cirvix.com/agentcontrol"
+Source = "https://github.com/CIRVIX/agent-control"
 
 [tool.hatch.build]
 exclude = ["**/__pycache__", "**/*.pyc", "**/.env*", "**/*.pem", "**/*.key"]
